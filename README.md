@@ -22,5 +22,4 @@ Key outtakes:
 - **Produced all spatial visualizations** in the final report: population/stop distribution maps, underserved-population charts, and on-demand service coverage maps
   
 ## Team
-Corinna Kinkela, Kiran Chataut, Muhammad Hassan Nasir, Pavithra Srinivas, Viraj Patel
 Supervised by César Núñez and Prof. Dr.-Ing. Antonios Tsakarestos, TUM Chair of Transportation Systems Engineering / Chair of Traffic Engineering and Control
